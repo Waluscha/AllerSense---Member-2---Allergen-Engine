@@ -1,0 +1,114 @@
+
+{
+  "database_version": "1.0",
+  "status": "starter_dataset_pending_verification",
+  "allergens": [
+    {
+      "id": "milk",
+      "name": "Milk"
+    },
+    {
+      "id": "soy",
+      "name": "Soy"
+    },
+    {
+      "id": "peanut",
+      "name": "Peanut"
+    },
+    {
+      "id": "tree_nut",
+      "name": "Tree Nuts"
+    },
+    {
+      "id": "egg",
+      "name": "Egg"
+    },
+    {
+      "id": "wheat",
+      "name": "Wheat"
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "ING001",
+      "name": "milk powder",
+      "aliases": ["dried milk", "milk solids"],
+      "allergen_id": "milk",
+      "relationship": "direct",
+      "source_status": "identified",
+      "verification_status": "needs_verification"
+    },
+    {
+      "id": "ING002",
+      "name": "casein",
+      "aliases": ["milk casein"],
+      "allergen_id": "milk",
+      "relationship": "derived",
+      "source_status": "identified",
+      "verification_status": "needs_verification"
+    },
+    {
+      "id": "ING003",
+      "name": "whey",
+      "aliases": ["whey powder", "whey protein"],
+      "allergen_id": "milk",
+      "relationship": "derived",
+      "source_status": "identified",
+      "verification_status": "needs_verification"
+    },
+    {
+      "id": "ING004",
+      "name": "soy flour",
+      "aliases": ["soya flour"],
+      "allergen_id": "soy",
+      "relationship": "direct",
+      "source_status": "identified",
+      "verification_status": "needs_verification"
+    },
+    {
+      "id": "ING005",
+      "name": "soy lecithin",
+      "aliases": ["soya lecithin"],
+      "allergen_id": "soy",
+      "relationship": "derived",
+      "source_status": "soy_named",
+      "verification_status": "needs_verification"
+    },
+    {
+      "id": "ING006",
+      "name": "peanut flour",
+      "aliases": ["groundnut flour"],
+      "allergen_id": "peanut",
+      "relationship": "direct",
+      "source_status": "identified",
+      "verification_status": "needs_verification"
+    },
+    {
+      "id": "ING007",
+      "name": "almond flour",
+      "aliases": ["ground almonds"],
+      "allergen_id": "tree_nut",
+      "relationship": "direct",
+      "source_status": "identified",
+      "verification_status": "needs_verification"
+    },
+    {
+      "id": "ING008",
+      "name": "egg albumin",
+      "aliases": ["egg white protein", "albumen"],
+      "allergen_id": "egg",
+      "relationship": "derived",
+      "source_status": "identified",
+      "verification_status": "needs_verification"
+    },
+    {
+      "id": "ING009",
+      "name": "wheat flour",
+      "aliases": ["whole wheat flour"],
+      "allergen_id": "wheat",
+      "relationship": "direct",
+      "source_status": "identified",
+      "verification_status": "needs_verification"
+    }
+  ]
+}
